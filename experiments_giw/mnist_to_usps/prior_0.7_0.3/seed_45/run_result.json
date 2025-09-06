@@ -1,0 +1,12 @@
+{
+  "train_dataset": "mnist",
+  "test_dataset": "usps",
+  "src_prior": 0.7,
+  "tgt_prior": 0.3,
+  "seed": 45,
+  "es_acc": 0.7738,
+  "es_macro_f1": 0.6768179731954942,
+  "es_auc": 0.6816262857142857,
+  "es_epoch": 5,
+  "best_val_risk": 0.17972530126571656
+}

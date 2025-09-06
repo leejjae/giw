@@ -1,0 +1,12 @@
+{
+  "train_dataset": "mnist",
+  "test_dataset": "svhn",
+  "src_prior": 0.5,
+  "tgt_prior": 0.5,
+  "seed": 43,
+  "es_acc": 0.5006,
+  "es_macro_f1": 0.3446634212852586,
+  "es_auc": 0.49912648,
+  "es_epoch": 5,
+  "best_val_risk": 0.16257285475730895
+}

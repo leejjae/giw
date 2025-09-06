@@ -1,0 +1,12 @@
+{
+  "train_dataset": "cifar",
+  "test_dataset": "cifarv2",
+  "src_prior": 0.7,
+  "tgt_prior": 0.3,
+  "seed": 46,
+  "es_acc": 0.6138,
+  "es_macro_f1": 0.6106036949454423,
+  "es_auc": 0.7878933333333333,
+  "es_epoch": 2,
+  "best_val_risk": 0.15416934490203857
+}
